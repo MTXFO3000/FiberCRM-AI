@@ -1,7 +1,7 @@
 {
   "name": "fibercrm-ai",
   "private": true,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "FiberCRM AI - CRM comercial",
   "author": "FiberCRM AI",
   "type": "module",
