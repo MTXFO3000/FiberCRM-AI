@@ -1,7 +1,7 @@
 {
   "name": "fibercrm-ai",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "FiberCRM AI - CRM comercial",
   "author": "FiberCRM AI",
   "type": "module",
@@ -58,6 +58,11 @@
       "dist/**/*",
       "main.cjs",
       "package.json"
-    ]
+    ],
+    "publish": {
+      "provider": "github",
+      "owner": "MTXFO3000",
+      "repo": "FiberCRM-AI"
+    }
   }
 }
