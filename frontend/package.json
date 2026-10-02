@@ -1,0 +1,63 @@
+{
+  "name": "fibercrm-ai",
+  "private": true,
+  "version": "1.0.0",
+  "description": "FiberCRM AI - CRM comercial",
+  "author": "FiberCRM AI",
+  "type": "module",
+  "main": "main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "desktop": "electron .",
+    "desktop:build": "npm run build && electron-builder"
+  },
+  "dependencies": {
+    "electron-updater": "^6.8.9",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.7",
+    "@vitejs/plugin-react": "^6.1.1",
+    "electron": "^44.5.1",
+    "electron-builder": "^26.15.3",
+    "eslint": "^10.10.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.6",
+    "globals": "^17.12.0",
+    "vite": "^8.3.0"
+  },
+  "build": {
+    "appId": "com.fibercrm.ai",
+    "productName": "FiberCRM AI",
+    "directories": {
+      "output": "release"
+    },
+    "extraResources": [
+      {
+        "from": "../backend/dist/fibercrm-backend.exe",
+        "to": "backend/fibercrm-backend.exe"
+      }
+    ],
+    "win": {
+      "target": "nsis",
+      "artifactName": "FiberCRM-AI-Setup-${version}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    },
+    "files": [
+      "dist/**/*",
+      "main.cjs",
+      "package.json"
+    ]
+  }
+}

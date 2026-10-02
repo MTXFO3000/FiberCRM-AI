@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# FastAPI / PyInstaller
+backend/build/
+backend/dist/
+*.spec
+
+# Node
+node_modules/
+
+# Electron
+frontend/release/
+frontend/dist/
+
+# Vite
+.vite/
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+# Visual Studio
+.vs/
